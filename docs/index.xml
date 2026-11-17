@@ -13,6 +13,15 @@
     </image>
     
     <item>
+      <title>divent: An R Package for Diversity Measures Based on Entropy</title>
+      <link>https://ericmarcon.github.io/publication/marcon-2026/</link>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://ericmarcon.github.io/publication/marcon-2026/</guid>
+      <description>&lt;p&gt;&lt;span class=&#34;__dimensions_badge_embed__&#34; data-doi=&#34;10.21105/joss.10860&#34;&gt;&lt;/span&gt;&lt;script async src=&#34;https://badge.dimensions.ai/badge.js&#34; charset=&#34;utf-8&#34;&gt;&lt;/script&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Tree diversity recovery in post-logging tropical forests: current knowledge and future directions</title>
       <link>https://ericmarcon.github.io/publication/putri-2026/</link>
       <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
@@ -486,8 +495,10 @@ Son objectif est pédagogique : bien comprendre les étapes de l’inférence en
 &lt;p&gt;Tutoriel pour la bibliométrie avec les données de Google Scholar ou de Scopus.&lt;/p&gt;
 &lt;p&gt;Le package &lt;em&gt;scholar&lt;/em&gt; permet d’accéder à l’API de Google Scholar pour analyser la production d’un auteur (ou d’une structure) disposant d’un identifiant, donc d’une page, Google Scholar.
 Par exemple, les citations annuelles sont obtenues facilement:&lt;/p&gt;
-&lt;pre class=&#34;r&#34;&gt;&lt;code&gt;library(&amp;quot;scholar&amp;quot;)
-library(&amp;quot;tidyverse&amp;quot;)&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class=&#34;r&#34;&gt;&lt;code&gt;library(&amp;quot;scholar&amp;quot;)&lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code&gt;## Warning: le package &amp;#39;scholar&amp;#39; a été compilé avec
+## la version R 4.6.2&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class=&#34;r&#34;&gt;&lt;code&gt;library(&amp;quot;tidyverse&amp;quot;)&lt;/code&gt;&lt;/pre&gt;
 &lt;pre&gt;&lt;code&gt;## ── Attaching core tidyverse packages ─────────────
 ## ✔ dplyr     1.2.1     ✔ readr     2.2.0
 ## ✔ forcats   1.0.1     ✔ stringr   1.6.0
