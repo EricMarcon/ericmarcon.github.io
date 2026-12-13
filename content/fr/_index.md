@@ -64,7 +64,7 @@ sections:
   - block: collection
     id: talks
     content:
-      title: Commnunications
+      title: Présentations
       filters:
         folders:
           - event

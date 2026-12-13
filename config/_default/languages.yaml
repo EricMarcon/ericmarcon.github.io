@@ -24,7 +24,7 @@ fr:
       - name: "Publications"
         url: "#featured"
         weight: 40
-      - name: "Communications"
+      - name: "Présentations"
         url: "#talks"
         weight: 60
       - name: "Logiciels"
