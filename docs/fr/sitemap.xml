@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ericmarcon.github.io/talk/mesurer-la-biodiversite-par-la-theorie-de-linformation/</loc>
+    <lastmod>2026-12-14T18:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://ericmarcon.github.io/event/</loc>
+    <lastmod>2026-12-14T18:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://ericmarcon.github.io/en/event/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr-fr"
+                href="https://ericmarcon.github.io/event/"
+                />
+  </url><url>
     <loc>https://ericmarcon.github.io/publication-type/article-journal/</loc>
     <lastmod>2026-11-17T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -111,20 +129,6 @@
     <loc>https://ericmarcon.github.io/talk/mesurer-la-biodiversite/</loc>
     <lastmod>2025-11-18T15:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://ericmarcon.github.io/event/</loc>
-    <lastmod>2025-11-18T15:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://ericmarcon.github.io/en/event/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr-fr"
-                href="https://ericmarcon.github.io/event/"
-                />
   </url><url>
     <loc>https://ericmarcon.github.io/publication/goulpeau-2025-a/</loc>
     <lastmod>2025-09-02T00:00:00+00:00</lastmod>
